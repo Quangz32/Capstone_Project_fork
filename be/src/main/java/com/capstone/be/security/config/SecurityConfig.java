@@ -56,7 +56,10 @@ public class SecurityConfig {
                 "/v3/api-docs/**",
                 "/swagger-ui/**",
                 "/swagger-ui.html",
-                "/api/v1/dev/**"
+                "/api/v1/dev/**",
+                "/api/contact-admin",
+                "/api/v1/contact-tickets/code/**",
+                "/api/v1/contact-tickets/email"
             ).permitAll()
             // Role-based access control
             .requestMatchers("/api/v1/reader/**").hasRole("READER")
